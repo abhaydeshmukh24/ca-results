@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Outer circle shadow -->
+  <circle cx="50" cy="50" r="48" fill="#ffffff" stroke="#023c6c" stroke-width="2.5" />
+  <circle cx="50" cy="50" r="44" fill="none" stroke="#d4af37" stroke-width="1" />
+  
+  <!-- Outer text path circle -->
+  <path id="textPath" d="M 50 8 A 42 42 0 1 1 49.9 8" fill="none" />
+  
+  <!-- Outer Text -->
+  <text font-family="Arial, Helvetica, sans-serif" font-size="5" font-weight="bold" fill="#023c6c" letter-spacing="1">
+    <textPath href="#textPath" startOffset="50%" text-anchor="middle">
+      THE INSTITUTE OF CHARTERED ACCOUNTANTS OF INDIA
+    </textPath>
+  </text>
+
+  <!-- Inner gold ring border -->
+  <circle cx="50" cy="50" r="32" fill="#faf6e8" stroke="#d4af37" stroke-width="1.5" />
+  <circle cx="50" cy="50" r="29" fill="none" stroke="#023c6c" stroke-width="0.5" />
+
+  <!-- Stylized Garuda (Eagle) in center -->
+  <!-- Body/Tail -->
+  <path d="M 50 35 L 47 43 L 53 43 Z" fill="#023c6c" />
+  <path d="M 50 43 L 45 68 L 47 70 L 50 64 L 53 70 L 55 68 Z" fill="#023c6c" />
+  
+  <!-- Wings (Left and Right) -->
+  <path d="M 47 43 Q 32 45 28 35 Q 26 50 45 58 Q 47 50 47 43" fill="#66ac4c" stroke="#509038" stroke-width="0.5" />
+  <path d="M 53 43 Q 68 45 72 35 Q 74 50 55 58 Q 53 50 53 43" fill="#66ac4c" stroke="#509038" stroke-width="0.5" />
+  
+  <!-- Wing feathers details (lines) -->
+  <path d="M 33 40 Q 38 48 45 52 M 30 45 Q 36 51 45 54 M 35 37 Q 39 44 46 47" stroke="#ffffff" stroke-width="0.75" fill="none" opacity="0.8" />
+  <path d="M 67 40 Q 62 48 55 52 M 70 45 Q 64 51 55 54 M 65 37 Q 61 44 54 47" stroke="#ffffff" stroke-width="0.75" fill="none" opacity="0.8" />
+
+  <!-- Head / Beak -->
+  <circle cx="50" cy="34" r="3.5" fill="#f4981f" stroke="#023c6c" stroke-width="0.5" />
+  <path d="M 50 31.5 Q 49 33 47 34 Q 49.5 35 50 36.5 Z" fill="#f4981f" stroke="#023c6c" stroke-width="0.5" />
+  
+  <!-- Scales of Justice (Center overlay) -->
+  <line x1="50" y1="36" x2="50" y2="48" stroke="#f4981f" stroke-width="1.2" />
+  <!-- Crossbeam -->
+  <line x1="41" y1="41" x2="59" y2="41" stroke="#f4981f" stroke-width="1" />
+  <!-- Pans -->
+  <line x1="41" y1="41" x2="38" y2="47" stroke="#d4af37" stroke-width="0.5" />
+  <line x1="41" y1="41" x2="44" y2="47" stroke="#d4af37" stroke-width="0.5" />
+  <path d="M 36 47 Q 41 49 46 47 Z" fill="#d4af37" stroke="#023c6c" stroke-width="0.25" />
+
+  <line x1="59" y1="41" x2="56" y2="47" stroke="#d4af37" stroke-width="0.5" />
+  <line x1="59" y1="41" x2="62" y2="47" stroke="#d4af37" stroke-width="0.5" />
+  <path d="M 54 47 Q 59 49 64 47 Z" fill="#d4af37" stroke="#023c6c" stroke-width="0.25" />
+
+  <!-- Wheat Ears (Agricultural Growth) border -->
+  <!-- Left Side -->
+  <path d="M 28 65 Q 23 58 24 50" stroke="#f4981f" stroke-width="0.75" fill="none" />
+  <circle cx="23" cy="58" r="1.2" fill="#f4981f" />
+  <circle cx="25" cy="55" r="1.2" fill="#f4981f" />
+  <circle cx="23" cy="52" r="1.2" fill="#f4981f" />
+  <circle cx="25" cy="49" r="1.2" fill="#f4981f" />
+  <!-- Right Side -->
+  <path d="M 72 65 Q 77 58 76 50" stroke="#f4981f" stroke-width="0.75" fill="none" />
+  <circle cx="77" cy="58" r="1.2" fill="#f4981f" />
+  <circle cx="75" cy="55" r="1.2" fill="#f4981f" />
+  <circle cx="77" cy="52" r="1.2" fill="#f4981f" />
+  <circle cx="75" cy="49" r="1.2" fill="#f4981f" />
+
+  <!-- Motto Banner -->
+  <path d="M 32 72 Q 50 78 68 72 L 66 77 Q 50 82 34 77 Z" fill="#f4981f" stroke="#d4af37" stroke-width="0.5" />
+  <!-- Small Sanskrit letter representatives -->
+  <text x="50" y="77" font-family="Arial, sans-serif" font-size="3" fill="#023c6c" text-anchor="middle" font-weight="bold">य एष सुप्तेषु जागर्ति</text>
+</svg>

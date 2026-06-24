@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICAI Exam Results - January 2026</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main Header -->
+    <header>
+        <div class="header-container">
+            <img src="logo.svg" alt="ICAI Logo" class="icai-logo">
+            <div class="header-text">
+                <h1>THE INSTITUTE OF CHARTERED ACCOUNTANTS OF INDIA</h1>
+                <h2>EXAMINATION RESULTS</h2>
+                <h3>Hosted by National Informatics Centre (NIC)</h3>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Banner -->
+    <div class="nav-banner">
+        <div class="nav-container">
+            <a href="index.html">Home</a>
+            <span>Current Date: <span id="live-date">June 24, 2026</span></span>
+        </div>
+    </div>
+
+    <!-- Main Content Area -->
+    <main>
+        <div class="portal-card">
+            <div class="card-title">
+                Examination Results - January 2026
+            </div>
+            <div class="portal-body">
+                <p class="info-text">Click on the respective link below to view your results:</p>
+                <ul class="result-links-list">
+                    <li>
+                        <a href="login.html?exam=foundation">
+                            Foundation Examination - January 2026
+                        </a>
+                        <span class="new-tag">New</span>
+                    </li>
+                    <li>
+                        <a href="login.html?exam=intermediate" style="color: #666666; cursor: not-allowed; text-decoration: none;" onclick="event.preventDefault(); alert('Intermediate results are not declared yet or this is a Foundation mockup portal.');">
+                            Intermediate Examination - January 2026
+                        </a>
+                    </li>
+                    <li>
+                        <a href="login.html?exam=final" style="color: #666666; cursor: not-allowed; text-decoration: none;" onclick="event.preventDefault(); alert('Final results are not declared yet or this is a Foundation mockup portal.');">
+                            Final Examination - January 2026
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="portal-card" style="margin-top: 20px;">
+            <div class="card-title" style="background-color: #fcfcfc; font-size: 13px; color: #4a5568;">
+                Important Information
+            </div>
+            <div class="portal-body" style="font-size: 12px; color: #4a5568; line-height: 1.6;">
+                <p style="margin-bottom: 8px;">1. Please keep your 6-digit Roll Number and 10-digit Registration Number ready to check your results.</p>
+                <p style="margin-bottom: 8px;">2. For security verification, you will need to enter a dynamic CAPTCHA security code displayed on the entry screen.</p>
+                <p>3. In case of any discrepancies, please contact the ICAI Helpdesk at the contact details provided on the main portal.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Copyright &copy; 2026. The Institute of Chartered Accountants of India. All rights reserved.</p>
+        <p style="margin-top: 5px;">
+            <a href="#">Terms of Use</a> | 
+            <a href="#">Privacy Policy</a> | 
+            <a href="#">Helpdesk</a> | 
+            Hosted by <strong style="color: #4a5568;">National Informatics Centre (NIC)</strong>
+        </p>
+    </footer>
+
+    <script>
+        // Update live date dynamically on the banner
+        const options = { year: 'numeric', month: 'long', day: 'numeric' };
+        document.getElementById('live-date').textContent = new Date().toLocaleDateString('en-US', options);
+    </script>
+</body>
+</html>

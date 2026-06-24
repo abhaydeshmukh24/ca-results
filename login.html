@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICAI Exam Results - January 2026 - Enter Credentials</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main Header -->
+    <header>
+        <div class="header-container">
+            <img src="logo.svg" alt="ICAI Logo" class="icai-logo">
+            <div class="header-text">
+                <h1>THE INSTITUTE OF CHARTERED ACCOUNTANTS OF INDIA</h1>
+                <h2>Foundation Examination Results - January 2026</h2>
+                <h3>Hosted by National Informatics Centre (NIC)</h3>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Banner -->
+    <div class="nav-banner">
+        <div class="nav-container">
+            <a href="index.html">&laquo; Back to Results Home</a>
+            <span>Current Date: <span id="live-date">June 24, 2026</span></span>
+        </div>
+    </div>
+
+    <!-- Main Content Area -->
+    <main>
+        <div class="portal-card">
+            <div class="card-title">
+                Foundation Examination - January 2026
+            </div>
+            <div class="portal-body">
+                <form id="result-form">
+                    <table class="form-table">
+                        <tr>
+                            <td class="form-label">
+                                <label for="rollNumber">Roll Number :</label>
+                            </td>
+                            <td class="form-input-container">
+                                <input type="text" id="rollNumber" name="rollNumber" maxlength="6" autocomplete="off" class="form-input" placeholder="Enter 6-digit Roll Number" required>
+                                <div id="roll-error" style="color: #cc0000; font-size: 11px; margin-top: 3px; display: none;">Please enter a valid 6-digit Roll Number.</div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="form-label">
+                                <label for="regNumber">Registration No. :</label>
+                            </td>
+                            <td class="form-input-container">
+                                <input type="text" id="regNumber" name="regNumber" maxlength="10" autocomplete="off" class="form-input" placeholder="Enter Registration No. (e.g. WRO1234567)" style="text-transform: uppercase;" required>
+                                <div id="reg-error" style="color: #cc0000; font-size: 11px; margin-top: 3px; display: none;">Please enter a valid 10-character Registration Number (e.g., WRO1234567).</div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="form-label">
+                                <label for="captchaInput">Enter CAPTCHA Code :</label>
+                            </td>
+                            <td class="form-input-container">
+                                <div class="captcha-row">
+                                    <canvas id="captchaCanvas" width="120" height="40" class="captcha-canvas" title="Click to refresh CAPTCHA"></canvas>
+                                    <button type="button" id="refreshCaptcha" class="captcha-refresh-btn">Refresh CAPTCHA</button>
+                                </div>
+                                <div style="margin-top: 8px;">
+                                    <input type="text" id="captchaInput" name="captchaInput" maxlength="6" autocomplete="off" class="form-input" style="width: 150px;" placeholder="Enter code shown" required>
+                                </div>
+                                <div id="captcha-error" style="color: #cc0000; font-size: 11px; margin-top: 3px; display: none;">Incorrect CAPTCHA code. Please try again.</div>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Submit</button>
+                        <button type="button" id="resetBtn" class="btn btn-secondary">Reset</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Copyright &copy; 2026. The Institute of Chartered Accountants of India. All rights reserved.</p>
+        <p style="margin-top: 5px;">
+            <a href="index.html">Terms of Use</a> | 
+            <a href="index.html">Privacy Policy</a> | 
+            <a href="index.html">Helpdesk</a> | 
+            Hosted by <strong style="color: #4a5568;">National Informatics Centre (NIC)</strong>
+        </p>
+    </footer>
+
+    <!-- App Script -->
+    <script src="app.js"></script>
+    <script>
+        // Update live date dynamically on the banner
+        const options = { year: 'numeric', month: 'long', day: 'numeric' };
+        document.getElementById('live-date').textContent = new Date().toLocaleDateString('en-US', options);
+    </script>
+</body>
+</html>

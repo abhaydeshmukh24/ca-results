@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICAI Exam Results - January 2026 - Statement of Marks</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main Header -->
+    <header>
+        <div class="header-container">
+            <img src="logo.svg" alt="ICAI Logo" class="icai-logo">
+            <div class="header-text">
+                <h1>THE INSTITUTE OF CHARTERED ACCOUNTANTS OF INDIA</h1>
+                <h2>Foundation Examination Results - January 2026</h2>
+                <h3>Hosted by National Informatics Centre (NIC)</h3>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Banner -->
+    <div class="nav-banner">
+        <div class="nav-container">
+            <a href="index.html">&laquo; Back to Results Home</a>
+            <span>Current Date: <span id="live-date">June 24, 2026</span></span>
+        </div>
+    </div>
+
+    <!-- Main Content Area -->
+    <main>
+        <div class="portal-card">
+            <div class="card-title">
+                Foundation Examination - January 2026
+            </div>
+            <div class="portal-body">
+                
+                <div class="scorecard-header">
+                    <h2>THE INSTITUTE OF CHARTERED ACCOUNTANTS OF INDIA</h2>
+                    <h3>FOUNDATION EXAMINATION - JANUARY 2026</h3>
+                    <h3 style="font-weight: bold; margin-top: 5px; text-decoration: underline;">STATEMENT OF MARKS</h3>
+                </div>
+
+                <!-- Candidate Info Table -->
+                <table class="candidate-info-table">
+                    <tr>
+                        <td class="label">Roll Number</td>
+                        <td class="value" id="disp-roll">123456</td>
+                    </tr>
+                    <tr>
+                        <td class="label">Name</td>
+                        <td class="value" id="disp-name" style="text-transform: uppercase; font-weight: bold;">Vishwajeet Anil Patil</td>
+                    </tr>
+                    <tr>
+                        <td class="label">Registration No.</td>
+                        <td class="value" id="disp-reg" style="text-transform: uppercase;">WRO1234567</td>
+                    </tr>
+                </table>
+
+                <!-- Marks Table -->
+                <!-- 
+                   USER CUSTOMIZATION TIP:
+                   To change the marks or candidate name:
+                   1. Change the values in 'disp-name' above.
+                   2. Change the marks in the 'Marks Obtained' column below (lines with class "subject-marks").
+                   The page will automatically recalculate the total, verify the pass/fail status, and write it in words.
+                -->
+                <table class="marks-table">
+                    <thead>
+                        <tr>
+                            <th>Paper</th>
+                            <th>Subject Name</th>
+                            <th>Maximum Marks</th>
+                            <th>Minimum Marks</th>
+                            <th>Marks Obtained</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="text-center">1</td>
+                            <td class="text-left">Accounting</td>
+                            <td class="text-center">100</td>
+                            <td class="text-center">40</td>
+                            <!-- EDIT MARKS HERE -->
+                            <td class="text-center subject-marks" id="p1-marks">65</td>
+                        </tr>
+                        <tr>
+                            <td class="text-center">2</td>
+                            <td class="text-left">Business Laws</td>
+                            <td class="text-center">100</td>
+                            <td class="text-center">40</td>
+                            <!-- EDIT MARKS HERE -->
+                            <td class="text-center subject-marks" id="p2-marks">55</td>
+                        </tr>
+                        <tr>
+                            <td class="text-center">3</td>
+                            <td class="text-left">Quantitative Aptitude (Business Mathematics, Logical Reasoning and Statistics)</td>
+                            <td class="text-center">100</td>
+                            <td class="text-center">40</td>
+                            <!-- EDIT MARKS HERE -->
+                            <td class="text-center subject-marks" id="p3-marks">52</td>
+                        </tr>
+                        <tr>
+                            <td class="text-center">4</td>
+                            <td class="text-left">Business Economics</td>
+                            <td class="text-center">100</td>
+                            <td class="text-center">40</td>
+                            <!-- EDIT MARKS HERE -->
+                            <td class="text-center subject-marks" id="p4-marks">68</td>
+                        </tr>
+                        <tr class="total-row">
+                            <td class="text-center"></td>
+                            <td class="text-left">Total Marks</td>
+                            <td class="text-center">400</td>
+                            <td class="text-center">-</td>
+                            <td class="text-center" id="total-marks">240</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p style="margin-bottom: 25px; font-weight: bold;">
+                    Total Marks Obtained (in words): <span id="total-words" style="text-transform: capitalize;">Two Hundred and Forty Only</span>
+                </p>
+
+                <!-- Result Status Container -->
+                <div id="result-status-box" class="result-status-container status-pass">
+                    RESULT STATUS:
+                    <div id="result-status-text" class="result-status-text">PASS</div>
+                </div>
+
+                <!-- Print & Reset buttons -->
+                <div class="print-actions">
+                    <button onclick="window.print();" class="btn btn-primary">Print Result</button>
+                    <a href="login.html?exam=foundation" class="btn btn-secondary" style="text-decoration: none; text-align: center; line-height: 1.4;">Check Another Result</a>
+                </div>
+
+                <!-- Official Note Box -->
+                <div class="note-box">
+                    <p><strong>Note:</strong></p>
+                    <p>1. The results published on net are for immediate information to the examinees. These cannot be treated as original mark sheets.</p>
+                    <p>2. Original mark sheets will be sent separately by post to the registered address of the candidates in due course.</p>
+                    <p>3. To pass the Foundation examination, a candidate must obtain at least 40% marks in each individual paper and a minimum of 50% marks in the aggregate of all papers.</p>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Copyright &copy; 2026. The Institute of Chartered Accountants of India. All rights reserved.</p>
+        <p style="margin-top: 5px;">
+            <a href="index.html">Terms of Use</a> | 
+            <a href="index.html">Privacy Policy</a> | 
+            <a href="index.html">Helpdesk</a> | 
+            Hosted by <strong style="color: #4a5568;">National Informatics Centre (NIC)</strong>
+        </p>
+    </footer>
+
+    <!-- Verification Script -->
+    <script>
+        // Update live date dynamically on the banner
+        const options = { year: 'numeric', month: 'long', day: 'numeric' };
+        document.getElementById('live-date').textContent = new Date().toLocaleDateString('en-US', options);
+
+        // Load input credentials if stored in localStorage
+        const storedRoll = localStorage.getItem('ca_rollNumber');
+        const storedReg = localStorage.getItem('ca_regNumber');
+        
+        if (storedRoll) {
+            document.getElementById('disp-roll').textContent = storedRoll;
+        }
+        if (storedReg) {
+            document.getElementById('disp-reg').textContent = storedReg.toUpperCase();
+        }
+
+        // Retrieve URL parameters (alternative to localStorage)
+        const urlParams = new URLSearchParams(window.location.search);
+        const urlRoll = urlParams.get('roll');
+        const urlReg = urlParams.get('reg');
+        if (urlRoll) document.getElementById('disp-roll').textContent = urlRoll;
+        if (urlReg) document.getElementById('disp-reg').textContent = urlReg.toUpperCase();
+
+        // Dynamically calculate total marks, display total in words, and evaluate PASS/FAIL
+        function updateScorecard() {
+            const markCells = document.querySelectorAll('.subject-marks');
+            let total = 0;
+            let passedAllSubjects = true;
+
+            markCells.forEach(cell => {
+                const mark = parseFloat(cell.textContent.trim());
+                if (!isNaN(mark)) {
+                    total += mark;
+                    if (mark < 40) {
+                        passedAllSubjects = false;
+                    }
+                }
+            });
+
+            // Set total marks
+            document.getElementById('total-marks').textContent = total;
+
+            // Convert to words
+            document.getElementById('total-words').textContent = numberToWords(total) + " Only";
+
+            // Determine PASS/FAIL (ICAI rule: 40% in each subject AND 50% in aggregate i.e. >= 200)
+            const resultBox = document.getElementById('result-status-box');
+            const resultText = document.getElementById('result-status-text');
+
+            if (passedAllSubjects && total >= 200) {
+                resultBox.className = 'result-status-container status-pass';
+                resultText.textContent = 'PASS';
+            } else {
+                resultBox.className = 'result-status-container status-fail';
+                resultText.textContent = 'FAIL';
+            }
+        }
+
+        // Helper function to convert number to words
+        function numberToWords(num) {
+            const a = ['', 'one ', 'two ', 'three ', 'four ', 'five ', 'six ', 'seven ', 'eight ', 'nine ', 'ten ', 'eleven ', 'twelve ', 'thirteen ', 'fourteen ', 'fifteen ', 'sixteen ', 'seventeen ', 'eighteen ', 'nineteen '];
+            const b = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
+
+            if ((num = num.toString()).length > 9) return 'overflow';
+            let n = ('000000000' + num).substr(-9).match(/^(\d{2})(\d{2})(\d{2})(\d{1})(\d{2})$/);
+            if (!n) return ''; 
+            let str = '';
+            str += (n[1] != 0) ? (a[Number(n[1])] || b[n[1][0]] + ' ' + a[n[1][1]]) + 'crore ' : '';
+            str += (n[2] != 0) ? (a[Number(n[2])] || b[n[2][0]] + ' ' + a[n[2][1]]) + 'lakh ' : '';
+            str += (n[3] != 0) ? (a[Number(n[3])] || b[n[3][0]] + ' ' + a[n[3][1]]) + 'thousand ' : '';
+            str += (n[4] != 0) ? (a[Number(n[4])] || b[n[4][0]] + ' ' + a[n[4][1]]) + 'hundred ' : '';
+            str += (n[5] != 0) ? ((str != '') ? 'and ' : '') + (a[Number(n[5])] || b[n[5][0]] + ' ' + a[n[5][1]]) : '';
+            return str.trim();
+        }
+
+        // Run calculations
+        updateScorecard();
+    </script>
+</body>
+</html>
